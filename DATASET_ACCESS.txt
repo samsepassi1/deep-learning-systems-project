@@ -1,0 +1,12 @@
+Fashion-MNIST Dataset Access
+============================
+Source: Zalando Research — https://github.com/zalandoresearch/fashion-mnist
+
+The dataset downloads automatically when deep_learning.ipynb is run:
+
+    torchvision.datasets.FashionMNIST(root='data', train=True, download=True, ...)
+
+No manual download required. PyTorch/torchvision handles retrieval automatically on first run.
+
+Size: 70,000 images (60,000 train / 10,000 test), 28x28 grayscale, 10 classes.
+License: MIT
